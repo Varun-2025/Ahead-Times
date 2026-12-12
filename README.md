@@ -1,4 +1,4 @@
-# The Ahead Times
+# Ahead Times
 
 *Indian markets, minus the yawns.* A personal daily finance e-newspaper that builds itself
 twice every weekday and lives at a shareable link. 100% free: GitHub Actions + GitHub Pages.
