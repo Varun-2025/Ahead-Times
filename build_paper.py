@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-THE AHEAD TIMES - daily Indian finance e-newspaper.
+AHEAD TIMES - daily Indian finance e-newspaper.
 
 Fetches market data (yfinance) + news (free RSS feeds), optionally rewrites the
 top stories in a witty Gen-Z finance voice with Google's free Gemini API, and
